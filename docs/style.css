@@ -287,4 +287,3 @@ nav{gap:clamp(14px,1.8vw,32px)}
 .booking #mode{color:var(--claret);font-size:.96rem}
 .lounge progress{width:100%;height:13px;accent-color:var(--claret);margin-bottom:16px}
 [data-book] p{overflow-wrap:anywhere}
-.booking textarea{width:100%;font:inherit;color:var(--ink);background:#fffcf5;border:1px solid #af8d85;border-radius:9px;padding:14px;resize:vertical;margin:0 0 20px}.booking form[data-request]>label:not(.agree){display:block;margin:18px 0 8px}.booking #request-result .inline{gap:12px}.booking #retry-match{display:block;margin-top:20px}.booking #profile-view .inline{margin-top:24px}
